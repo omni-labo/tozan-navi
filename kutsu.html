@@ -3,99 +3,186 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>登山靴の選び方｜登山・ハイキング入門ナビ</title>
+<title>登山靴の選び方｜ローカットとハイカット、サイズ合わせと試し履きのコツ｜登山・ハイキング入門ナビ</title>
 <meta name="description" content="登山靴の選び方を初心者向けに解説。ローカット・ミッドカット・ハイカットの違い、サイズ合わせの目安、試し履きで確認したいポイント、価格帯の目安までまとめました。">
-<script src="https://cdn.tailwindcss.com"></script>
-<style>body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;}</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;600;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-[#F6F7F3] text-stone-800 antialiased">
+<body>
+<div class="progress" id="progress"></div>
 
-<header class="bg-white border-b border-[#DDE3D5] sticky top-0 z-40">
-<div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
-<a href="index.html" class="font-bold text-lg text-stone-800">登山・ハイキング入門<span class="text-[#5F7355]">ナビ</span></a>
-<nav class="text-sm space-x-4">
-<a href="index.html#articles" class="text-stone-600 hover:text-[#4A5D43]">記事一覧</a>
-<a href="privacy.html" class="text-stone-600 hover:text-[#4A5D43]">運営者情報</a>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">登山・ハイキング入門<span class="accent">ナビ</span><small>TOZAN &amp; HIKING NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
 </nav>
 </div>
 </header>
 
-<main class="max-w-3xl mx-auto px-4 py-10">
-<p class="text-xs font-bold text-[#4A5D43] bg-[#EDF1E8] inline-block px-2 py-1 rounded">装備の基本</p>
-<h1 class="text-2xl sm:text-3xl font-bold mt-3 leading-snug">登山靴の選び方｜ローカットとハイカット、サイズ合わせと試し履きのコツ</h1>
-<p class="text-sm text-stone-500 mt-3">※この記事にはアフィリエイト広告（PR）が含まれます。</p>
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>装備の基本</span><span class="sep">›</span><span>登山靴の選び方</span>
+</nav>
 
-<div class="bg-white rounded-2xl border border-[#DDE3D5] p-6 mt-6 space-y-5 leading-relaxed text-[15px]">
-<h2 class="font-bold text-lg border-l-4 border-[#5F7355] pl-3">カットの高さで選ぶ：ロー・ミッド・ハイの違い</h2>
-<ul class="list-disc pl-6 space-y-1">
-<li><strong>ローカット</strong>（くるぶし下）：軽くて歩きやすく、整備された低山やハイキングコース向き。足首のサポートは弱めです</li>
-<li><strong>ミッドカット</strong>（くるぶし丈）：足首をほどよく支え、岩や木の根のある登山道でも安心感があります。初心者の日帰り登山の主流です</li>
-<li><strong>ハイカット</strong>（くるぶし上）：足首をしっかり固定し、重い荷物や岩場・ガレ場の多い山行向き。その分、重量があり価格も上がります</li>
-</ul>
-<p>初めての一足は、行く山に合わせて選ぶのが基本です。日帰りの低山中心ならミッドカットが扱いやすく、迷ったら店員に「どんな山に行くか」を伝えて相談しましょう。</p>
+<span class="kicker">装備の基本</span>
+<h1 class="article-title">登山靴の選び方<br>ローカットとハイカット、サイズ合わせと試し履きのコツ</h1>
+<p class="lede">靴選びは山歩きの土台です。カットの高さによる違い、つま先の余裕の目安、お店での試し履きで確認したいポイントを、順番に解説します。</p>
+<div class="byline">
+<span class="who">山歩きラボ編集部</span>
+<span>公開：2026年11月25日</span>
+<span>読了目安：約5分</span>
+</div>
+<p class="pr-note">※この記事にはアフィリエイト広告（PR）が含まれます。</p>
 
-<h2 class="font-bold text-lg border-l-4 border-[#5F7355] pl-3">ソールと防水性もチェック</h2>
-<ul class="list-disc pl-6 space-y-1">
+<figure class="photo">
+<img src="https://images.pexels.com/photos/5563188/pexels-photo-5563188.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="苔むした登山道に立つ革の登山靴のクローズアップ">
+<figcaption>Photo: Yaroslav Shuraev / Pexels</figcaption>
+</figure>
+
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#cut">カットの高さで選ぶ：ロー・ミッド・ハイの違い</a></li>
+<li><a href="#sole">ソールと防水性もチェック</a></li>
+<li><a href="#size">サイズ合わせの目安</a></li>
+<li><a href="#trial">試し履きで確認したいポイント</a></li>
+<li><a href="#price">価格の目安</a></li>
+</ol>
+</nav>
+
+<div class="prose">
+
+<section id="cut">
+<h2><span class="no">01</span>カットの高さで選ぶ：ロー・ミッド・ハイの違い</h2>
+<p>初めての一足は、行く山に合わせて選ぶのが基本です。カットの高さは、足首のサポートと歩きやすさのバランスを決めます。</p>
+<div class="tbl-wrap">
+<table class="cmp">
+<thead><tr><th></th><th>特徴</th><th>向いている場面</th></tr></thead>
+<tbody>
+<tr><th>ローカット（くるぶし下）</th><td>軽くて歩きやすい。足首のサポートは弱め</td><td>整備された低山やハイキングコース</td></tr>
+<tr><th>ミッドカット（くるぶし丈）</th><td>足首をほどよく支える。初心者の日帰り登山の主流</td><td>岩や木の根のある登山道</td></tr>
+<tr><th>ハイカット（くるぶし上）</th><td>足首をしっかり固定。その分、重量があり価格も上がる</td><td>重い荷物や岩場・ガレ場の多い山行</td></tr>
+</tbody>
+</table>
+</div>
+<p>日帰りの低山中心ならミッドカットが扱いやすく、迷ったら店員に「どんな山に行くか」を伝えて相談しましょう。</p>
+</section>
+
+<figure class="photo mid">
+<img src="https://images.pexels.com/photos/8729056/pexels-photo-8729056.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="岩の多い登山道で靴紐を結ぶハイカー">
+<figcaption>Photo: Katya Wolf / Pexels</figcaption>
+</figure>
+
+<section id="sole">
+<h2><span class="no">02</span>ソールと防水性もチェック</h2>
+<ul>
 <li><strong>ソール（靴底）</strong>：登山靴は凹凸のあるラグパターンで、土や岩の上でも滑りにくく作られています。スニーカーとの大きな違いはここです</li>
 <li><strong>防水透湿素材</strong>：雨や水たまりでも濡れにくく、蒸れを逃がす素材を使ったモデルが多くあります。ただし完全防水ではないので、深い水場では浸水します</li>
 <li><strong>重さと硬さ</strong>：ソールが硬めの靴は岩場で安定し、柔らかめの靴は長距離で疲れにくい傾向があります</li>
 </ul>
+</section>
 
-<h2 class="font-bold text-lg border-l-4 border-[#5F7355] pl-3">サイズ合わせの目安</h2>
-<ul class="list-disc pl-6 space-y-1">
+<div class="memo">
+<p class="memo-label">編集部のメモ</p>
+<p>試し履きは「買い物」ではなく、山行の予行演習だと編集部では考えています。傾斜台で下りを再現し、厚手のソックスで合わせる。この記事の手順は、店頭でそのまま使える順番に並べています。迷ったら、行く山の名前を店員に伝えることから始めてください。</p>
+<p class="sign">─ 山歩きラボ編集部</p>
+</div>
+
+
+
+<section id="size">
+<h2><span class="no">03</span>サイズ合わせの目安</h2>
+<ul>
 <li>つま先に<strong>1〜1.5cm程度の余裕</strong>があること。下り坂でつま先が当たって爪を痛めるのを防ぎます</li>
 <li>かかとは浮かず、指は軽く動かせる程度が目安です</li>
 <li>登山用の<strong>厚手のソックスを履いた状態</strong>で合わせること。普段の靴より0.5〜1cm大きいサイズになることも珍しくありません</li>
 <li>足は夕方にむくみやすいので、試着は<strong>午後〜夕方</strong>がおすすめです</li>
 </ul>
+</section>
 
-<h2 class="font-bold text-lg border-l-4 border-[#5F7355] pl-3">試し履きで確認したいポイント</h2>
-<ul class="list-disc pl-6 space-y-1">
-<li><strong>両足とも履く</strong>（左右で足の大きさが違うことは普通です）</li>
-<li>店内の<strong>傾斜台や階段</strong>で、下りを想定してつま先の当たりを確認する</li>
-<li>靴紐は足首側から順に締め、かかとを固定してから歩いてみる</li>
-<li>少しでも「当たって痛い」場所がある靴は避ける。山では何時間も歩くため、小さな違和感が大きな痛みになります</li>
+<section id="trial">
+<h2><span class="no">04</span>試し履きで確認したいポイント</h2>
+<ul class="check">
+<li><input type="checkbox"><span class="tx"><strong>両足とも履く</strong>（左右で足の大きさが違うことは普通です）</span></li>
+<li><input type="checkbox"><span class="tx">店内の<strong>傾斜台や階段</strong>で、下りを想定してつま先の当たりを確認する</span></li>
+<li><input type="checkbox"><span class="tx">靴紐は足首側から順に締め、かかとを固定してから歩いてみる</span></li>
+<li><input type="checkbox"><span class="tx">少しでも「当たって痛い」場所がある靴は避ける</span></li>
 </ul>
-<p>購入後は、本番の前に近所の散歩や公園で<strong>慣らし履き</strong>をしておくと、靴擦れのリスクを減らせます。</p>
+<p>山では何時間も歩くため、小さな違和感が大きな痛みになります。購入後は、本番の前に近所の散歩や公園で<strong>慣らし履き</strong>をしておくと、靴擦れのリスクを減らせます。</p>
+</section>
 
-<h2 class="font-bold text-lg border-l-4 border-[#5F7355] pl-3">価格の目安</h2>
+<section id="price">
+<h2><span class="no">05</span>価格の目安</h2>
 <p>初心者向けの登山靴は<strong>おおよそ1万〜3万円程度</strong>の価格帯が中心です。軽量性や防水素材、ソールの性能で価格が変わります。最初の一足は、安さだけで選ばず「足に合うこと」を最優先にしてください。</p>
+<div class="ad-box">
+<h3>商品を探す</h3>
+<p>価格と在庫は各ストアで確認できます。（アフィリエイトリンクは準備中です）</p>
+<span class="soon">楽天市場で探す（準備中）</span>
+<span class="soon">Amazonで探す（準備中）</span>
+</div>
+<p class="note">※価格の目安は一般的な市販価格をもとにした編集部の参考値です。実際の価格は販売店でご確認ください。</p>
+</section>
 
-<div class="bg-[#EDF1E8] rounded-xl p-5">
-<h3 class="font-bold">商品を探す</h3>
-<p class="text-sm text-stone-600 mt-1">価格と在庫は各ストアで確認できます。（アフィリエイトリンクは準備中です）</p>
-<div class="flex flex-wrap gap-3 mt-3">
-<span class="bg-white border border-stone-300 text-stone-500 px-4 py-2 rounded-lg text-sm font-bold">楽天市場で探す（準備中）</span>
-<span class="bg-white border border-stone-300 text-stone-500 px-4 py-2 rounded-lg text-sm font-bold">Amazonで探す（準備中）</span>
+</div>
+
+<div class="author-box">
+<div class="author-mark">山</div>
+<div>
+<h3>山歩きラボ編集部</h3>
+<p>登山・ハイキング初心者向けに、装備の選び方と安全の基礎を編集している編集部です。メーカーや公的機関の公表情報をもとに、数値の目安には出典の考え方を添え、初めての一歩でつまずきやすい点を先回りして整理しています。</p>
 </div>
 </div>
 
-<p class="text-sm text-stone-500">※価格の目安は一般的な市販価格をもとにした編集部の参考値です。実際の価格は販売店でご確認ください。</p>
-</div>
-  <div class="bg-white rounded-2xl border border-stone-200 p-6 mt-6">
-    <h2 class="font-bold text-lg border-l-4 border-[#5F7355] pl-3">関連記事</h2>
-    <ul class="mt-4 space-y-2 leading-relaxed">
-      <li><a href="rucksack.html" class="text-stone-600 font-bold underline">登山リュックの選び方｜容量の目安と背面長、雨対策の基本</a></li>
-      <li><a href="rain.html" class="text-stone-600 font-bold underline">レインウェアの選び方｜透湿防水の考え方とセパレート型のすすめ</a></li>
-      <li><a href="soubi.html" class="text-stone-600 font-bold underline">初心者の装備リスト｜日帰りハイキングの必需品と重ね着の基本</a></li>
-      <li><a href="keikaku.html" class="text-stone-600 font-bold underline">登山計画と安全の基礎｜登山届・天気の確認・引き返す判断</a></li>
-    </ul>
-  </div>
+<nav class="prevnext">
+<a href="rucksack.html"><span class="dir">← 前の記事</span><span class="ttl">登山リュックの選び方｜容量の目安と背面長、雨対策の基本</span></a>
+<span class="empty">これが最初の記事です</span>
+</nav>
 
-
-<div class="mt-8 text-center">
-<a href="index.html#articles" class="text-[#4A5D43] font-bold underline">記事一覧に戻る</a>
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="rucksack.html">登山リュックの選び方｜容量の目安と背面長、雨対策の基本<span class="arr">→</span></a></li>
+<li><a href="rain.html">レインウェアの選び方｜透湿防水の考え方とセパレート型のすすめ<span class="arr">→</span></a></li>
+<li><a href="soubi.html">初心者の装備リスト｜日帰りハイキングの必需品と重ね着の基本<span class="arr">→</span></a></li>
+<li><a href="keikaku.html">登山計画と安全の基礎｜登山届・天気の確認・引き返す判断<span class="arr">→</span></a></li>
+</ul>
 </div>
 </main>
 
-<footer class="bg-white border-t border-[#DDE3D5]">
-<div class="max-w-4xl mx-auto px-4 py-6 text-center text-xs text-stone-500 space-y-2">
-<p>本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。</p>
-<p>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
-<p><a href="privacy.html" class="underline">プライバシーポリシー・運営者情報</a></p>
-<p>© 山歩きラボ編集部</p>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">登山・ハイキング入門<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© 山歩きラボ編集部</p>
 </div>
 </footer>
 
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){
+    var h=document.documentElement;
+    var max=h.scrollHeight-h.clientHeight;
+    bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+  document.querySelectorAll('ul.check li').forEach(function(li){
+    var box=li.querySelector('input[type="checkbox"]');
+    if(!box)return;
+    box.addEventListener('change',function(){li.classList.toggle('done',box.checked);});
+    li.addEventListener('click',function(e){if(e.target!==box){box.checked=!box.checked;li.classList.toggle('done',box.checked);}});
+  });
+})();
+</script>
 </body>
 </html>
