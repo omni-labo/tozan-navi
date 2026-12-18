@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>登山の消費カロリーと行動食の量を無料計算｜体重・荷物・行動時間から目安｜登山・ハイキング入門ナビ</title>
+<meta name="description" content="体重・荷物の重さ・行動時間と山のきつさを選ぶと、登山の消費エネルギーと行動中に補いたい行動食の量の目安を計算できる無料ツール。METs表を土台に出典と安全の注意書きを添えました。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@500;600;700;900&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="canonical" href="https://omni-labo.github.io/tozan-navi/calorie.html">
+<meta property="og:title" content="登山の消費カロリーと行動食の量を無料計算｜体重・荷物・行動時間から目安｜登山・ハイキング入門ナビ">
+<meta property="og:description" content="体重・荷物の重さ・行動時間と山のきつさを選ぶと、登山の消費エネルギーと行動中に補いたい行動食の量の目安を計算できる無料ツール。METs表を土台に出典と安全の注意書きを添えました。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://omni-labo.github.io/tozan-navi/calorie.html">
+<meta property="og:site_name" content="登山・ハイキング入門ナビ">
+<meta property="og:image" content="https://images.pexels.com/photos/5064600/pexels-photo-5064600.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="登山の消費カロリーと行動食の量を無料計算｜体重・荷物・行動時間から目安｜登山・ハイキング入門ナビ">
+<meta name="twitter:description" content="体重・荷物の重さ・行動時間と山のきつさを選ぶと、登山の消費エネルギーと行動中に補いたい行動食の量の目安を計算できる無料ツール。METs表を土台に出典と安全の注意書きを添えました。">
+<meta name="twitter:image" content="https://images.pexels.com/photos/5064600/pexels-photo-5064600.jpeg?auto=compress&cs=tinysrgb&w=1200">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "登山の消費カロリーと行動食の量を無料計算｜体重・荷物・行動時間から目安",
+  "description": "体重・荷物の重さ・行動時間と山のきつさを選ぶと、登山の消費エネルギーと行動中に補いたい行動食の量の目安を計算できる無料ツール。METs表を土台に出典と安全の注意書きを添えました。",
+  "author": {"@type": "Organization", "name": "山歩きラボ編集部"},
+  "publisher": {"@type": "Organization", "name": "登山・ハイキング入門ナビ"},
+  "mainEntityOfPage": "https://omni-labo.github.io/tozan-navi/calorie.html",
+  "datePublished": "2026-12-18",
+  "dateModified": "2026-12-18",
+  "image": "https://images.pexels.com/photos/5064600/pexels-photo-5064600.jpeg?auto=compress&cs=tinysrgb&w=1200"
+}
+</script>
+<style>
+.tool-box{border:2px solid currentColor;border-radius:12px;padding:1.1rem 1.1rem .6rem;margin:1.2rem 0}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.9rem}
+.tool-grid label{display:block;font-weight:700;font-size:.9rem}
+.tool-grid input,.tool-grid select{display:block;width:100%;box-sizing:border-box;margin-top:.35rem;padding:.65rem;font-size:1.05rem;border:1px solid #888;border-radius:8px;background:#fff;color:#111}
+.tool-result{font-size:1.08rem;line-height:1.9;margin:1rem 0;padding:.9rem 1rem;background:rgba(127,127,127,.12);border-radius:10px}
+.tool-result strong{font-size:1.25rem}
+.tool-note{font-size:.85rem;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="site-head">
+<div class="site-head-in">
+<a href="index.html" class="logo">登山・ハイキング入門<span class="accent">ナビ</span><small>TOZAN &amp; HIKING NAVI</small></a>
+<nav class="site-nav">
+<a href="index.html#articles">記事一覧</a>
+<a href="index.html#categories">カテゴリ</a>
+<a href="privacy.html">運営者情報</a>
+</nav>
+</div>
+</header>
+<main class="wrap-narrow">
+<nav class="crumbs">
+<a href="index.html">トップ</a><span class="sep">›</span><span>無料ツール</span><span class="sep">›</span><span>登山の消費カロリーと行動食の量を無料計算｜体重・荷物・行動時間から目安</span>
+</nav>
+<span class="kicker">無料ツール</span>
+<h1 class="article-title">登山の消費カロリーと行動食の量を無料計算｜体重・荷物・行動時間から目安</h1>
+<p class="lede">体重と荷物、行動時間を入れると、消費カロリーと行動食の量の目安が出ます。シャリバテ対策の準備に使ってください。</p>
+<div class="byline">
+<span class="who">山歩きラボ編集部</span>
+<span>公開：2026年12月18日</span>
+<span>読了目安：約4分</span>
+</div>
+<p class="pr-note">※この記事にはアフィリエイト広告（PR）が含まれます。計算はこのページ内だけで行い、入力内容は送信・保存されません。</p>
+<nav class="toc">
+<p class="toc-title">目次</p>
+<ol>
+<li><a href="#tool">消費カロリーと行動食の量を計算する</a></li>
+<li><a href="#formula">計算の前提と出典</a></li>
+<li><a href="#safety">注意書き（免責）</a></li>
+</ol>
+</nav>
+<div class="prose">
+<section id="tool">
+<h2><span class="no">01</span>消費カロリーと行動食の量を計算する</h2>
+<p>体重と荷物の重さ、行動時間を入れると<strong>消費エネルギーの目安</strong>と、行動中に補いたい行動食の量が出ます。水分量は<a href="course-time.html">コースタイムと水分量の計算</a>で合わせて確認してください。</p>
+<div class="tool-box">
+<div class="tool-grid">
+<label>体重（kg）<input id="weight" type="number" min="0" step="1" value="60"></label>
+<label>荷物の重さ（kg）<input id="pack" type="number" min="0" step="0.5" value="7"></label>
+<label>行動時間（時間・休憩除く）<input id="hours" type="number" min="0" step="0.5" value="5"></label>
+<label>山のきつさ
+<select id="mets">
+<option value="6.0">なだらかなハイキング</option>
+<option value="7.5" selected>一般的な登山</option>
+<option value="9.0">急登が多い・岩場</option>
+</select></label>
+<label>行動中に補う割合
+<select id="ratio">
+<option value="0.3">3割（下山後の食事で補う）</option>
+<option value="0.5" selected>5割（標準）</option>
+<option value="0.7">7割（長丁場・寒い日）</option>
+</select></label>
+</div>
+<div class="tool-result" id="result" aria-live="polite"></div>
+<p class="tool-note">消費エネルギー（kcal）＝METs×（体重＋荷物）×行動時間×1.05。おにぎり1個を約180kcal、ゼリー飲料1個を約180kcalとして換算しています（商品の栄養成分表示で確認してください）。</p>
+</div>
+</section>
+<section id="formula">
+<h2><span class="no">02</span>計算の前提と出典</h2>
+<p>運動強度の目安には、国立健康・栄養研究所「身体活動のメッツ表」の値を土台にしています。同表ではハイキングが6.0メッツ前後、荷物を背負う登山がそれより高い値で示されています（出典：<a href="https://www.nibn.go.jp/eiken/programs/2011mets.pdf" rel="nofollow">国立健康・栄養研究所 身体活動のメッツ表</a>）。消費エネルギーは「METs×体重（kg）×時間×1.05」で求める一般的な換算式を使い、荷物の重さを体重に加えています。</p>
+<p>実際の消費量は、斜度・路面・気温・体力・歩く速さで変わります。行動食は一度に大量に食べるのではなく、休憩ごとに少しずつ補う前提で量を決めてください。</p>
+</section>
+<section id="safety">
+<h2><span class="no">03</span>注意書き（免責）</h2>
+<ul>
+<li><strong>この計算は目安です。</strong>シャリバテ（エネルギー不足で動けなくなる状態）を避けるため、計算より少し多めの行動食と、非常食を別に持ってください。</li>
+<li>体調不良、持病、暑熱・寒冷の条件では必要な量が変わります。不安がある場合は医療機関や登山の専門家に相談してください。</li>
+<li>水分と塩分の補給も合わせて計画してください。目安は<a href="suibun.html">登山の水分補給と行動食</a>と<a href="course-time.html">コースタイムと水分量の計算</a>で確認できます。</li>
+</ul>
+<p>装備の確認は<a href="soubi.html">初心者の装備リスト</a>も合わせてどうぞ。行動食や水筒を探すときは、Amazon・楽天市場の登山用品も便利です（PR）。</p>
+</section>
+<script>
+(function(){
+  var ids=['weight','pack','hours','mets','ratio'];
+  function num(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:0;}
+  function calc(){
+    var kcal=num('mets')*(num('weight')+num('pack'))*num('hours')*1.05;
+    var snack=kcal*num('ratio');
+    document.getElementById('result').innerHTML=
+      '消費エネルギーの目安：<strong>約'+Math.round(kcal/10)*10+'kcal</strong><br>'+
+      '行動中に補いたい量：<strong>約'+Math.round(snack/10)*10+'kcal</strong><br>'+
+      '換算すると：おにぎり約'+(snack/180).toFixed(1)+'個分／ゼリー飲料約'+(snack/180).toFixed(1)+'個分（組み合わせて少しずつ）';
+  }
+  ids.forEach(function(id){document.getElementById(id).addEventListener('input',calc);document.getElementById(id).addEventListener('change',calc);});
+  calc();
+})();
+</script>
+<p style="text-align:center;margin:16px 0 4px;"><a href="//af.moshimo.com/af/c/click?a_id=5926966&p_id=170&pc_id=185&pl_id=4064" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>Amazonで登山用品を探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5926966&p_id=170&pc_id=185&pl_id=4064" width="1" height="1" style="border:none;" loading="lazy"></p>
+<p style="text-align:center;margin:16px 0 4px;"><a href="https://af.moshimo.com/af/c/click?a_id=5925536&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2F%E7%99%BB%E5%B1%B1%20%E6%B0%B4%E7%AD%92%2F" rel="nofollow" referrerpolicy="no-referrer-when-downgrade" attributionsrc>楽天市場で登山 水筒を探す</a><img src="//i.moshimo.com/af/i/impression?a_id=5925536&p_id=54&pc_id=54&pl_id=616" width="1" height="1" style="border:none;" loading="lazy"></p>
+</div>
+<div class="author-box">
+<div class="author-mark">山</div>
+<div>
+<h3>山歩きラボ編集部</h3>
+<p>登山・ハイキング初心者向けに、装備の選び方と安全の基礎を編集している編集部です。メーカーや公的機関の公表情報をもとに、数値の目安には出典の考え方を添え、初めての一歩でつまずきやすい点を先回りして整理しています。</p>
+</div>
+</div>
+<div class="related">
+<div class="related-head"><h2>関連記事</h2></div>
+<ul>
+<li><a href="course-time.html">登山のコースタイムと水分量を計算する<span class="arr">→</span></a></li>
+<li><a href="suibun.html">登山の水分補給と行動食<span class="arr">→</span></a></li>
+<li><a href="soubi.html">初心者の装備リスト<span class="arr">→</span></a></li>
+<li><a href="keikaku.html">登山計画と安全の基礎<span class="arr">→</span></a></li>
+</ul>
+</div>
+</main>
+<footer class="site-foot">
+<div class="foot-in">
+<p class="foot-logo">登山・ハイキング入門<span class="accent">ナビ</span></p>
+<nav class="foot-nav">
+<a href="index.html">トップ</a>
+<a href="index.html#articles">記事一覧</a>
+<a href="privacy.html">プライバシーポリシー・運営者情報</a>
+<a href="policy.html">選定基準・編集ポリシー</a>
+</nav>
+<p class="foot-note">本サイトはアフィリエイト広告（Amazonアソシエイト、楽天アフィリエイト等）を利用しています。<br>Amazonのアソシエイトとして、当メディアは適格販売により収入を得ています。</p>
+<p class="foot-note" style="margin-top:.6rem;">© 山歩きラボ編集部</p>
+</div>
+</footer>
+<script>
+(function(){
+  var bar=document.getElementById('progress');
+  function onScroll(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop/max)*100:0)+'%';}
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
